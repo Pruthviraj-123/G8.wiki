@@ -1,6 +1,5 @@
 ## Need statement: 
-### A household product making company prepares a Grain filtering machine to filter the grains with foreign 
-### particles.
+### A household product making company prepares a Grain filtering machine to filter the grains with foreign particles.
 ## **1.1 Question and answers**
                                                   Table 1: Question and answers
 
