@@ -6,7 +6,7 @@
 |sl.no|Question|Answers|Objective/Functions/Constraint|
 |-----|--------|-------|---------------------------|
 |1|Should be grain filtering machine is automated or manual|Automatic|Objective|
-|2|What should be the Size of the machine|1*1*1|Constraint|
+|2|What should be the Size of the machine|1ft 1ft 1ft|Constraint|
 |3|Is machine can be cleanable|Yes|Objective|
 |4|Is it filter multiple grains |Yes|Function|
 |5|What is the   capacity of the machine|1kg|Constraint|
